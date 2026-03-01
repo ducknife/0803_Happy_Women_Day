@@ -1,58 +1,227 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Women's Day</title>
+    <meta name="description" content="Chúc mừng ngày Quốc tế Phụ nữ 8/3 - Happy Women's Day từ A* Squad">
+    <title>Happy Women's Day 🌸</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pacifico&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="section-1">
+    <canvas id="petals-canvas"></canvas>
+
+    <!-- TOP NAV -->
+    <nav class="top-nav">
+        <a href="#" class="nav-brand">A* Squad</a>
+        <ul class="nav-links">
+            <li><a href="#cards">Thành viên</a></li>
+            <li><a href="#message">Lời chúc</a></li>
+        </ul>
+    </nav>
+
+    <!-- MARQUEE BANNER -->
+    <div class="marquee-banner">
+        <div class="marquee-track">
+            <span class="marquee-text">🌸 CHÀO MỪNG NGÀY QUỐC TẾ PHỤ NỮ 8/3 <span class="marquee-dot"></span> HAPPY WOMEN'S DAY <span class="marquee-dot"></span> CHÀO MỪNG NGÀY QUỐC TẾ PHỤ NỮ 8/3 <span class="marquee-dot"></span> HAPPY WOMEN'S DAY 🌸</span>
+            <span class="marquee-text">🌸 CHÀO MỪNG NGÀY QUỐC TẾ PHỤ NỮ 8/3 <span class="marquee-dot"></span> HAPPY WOMEN'S DAY <span class="marquee-dot"></span> CHÀO MỪNG NGÀY QUỐC TẾ PHỤ NỮ 8/3 <span class="marquee-dot"></span> HAPPY WOMEN'S DAY 🌸</span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero">
         <h1 class="title">Happy Women's Day</h1>
+        <p class="subtitle">Ngày Quốc tế Phụ nữ 8 / 3</p>
+        <div class="hero-line"></div>
+    </header>
+
+    <!-- CARDS SECTION -->
+    <section class="section-cards" id="cards">
+        <div class="section-heading">
+            <h2>Gửi những bóng hồng của A* Squad</h2>
+            <p>Nhấn vào để đọc lời chúc dành riêng cho bạn</p>
+        </div>
+        <div class="cards-grid">
+
+            <article class="card" data-name="Nguyễn Thị Yến Vy" data-message="Yến Vy ơi, nhân ngày 8/3, anh em A* Squad muốn gửi đến chị những lời chúc chân thành nhất. Chúc chị luôn rạng rỡ như ánh nắng ban mai, luôn giữ được nụ cười ấm áp ấy và đạt được mọi điều chị hướng tới. Chị xứng đáng với mọi điều tốt đẹp nhất! 🌸✨" onclick="openEnvelope(this)">
+                <div class="card-img"><img src="image/member/YenVy.jpg" alt="Yến Vy"></div>
+                <div class="card-body">
+                    <h3 class="card-name">Nguyễn Thị Yến Vy</h3>
+                    <p class="card-tagline">8/3 Nhiều quà nhé !</p>
+                    <span class="card-btn">✉️ Đọc lời chúc</span>
+                </div>
+            </article>
+
+            <article class="card" data-name="Đỗ Thị Thu Huế" data-message="Thu Huế ơi, nhân ngày Quốc tế Phụ nữ, A* Squad chúc chị luôn tỏa nắng và rạng rỡ như chính tên của mình. Mong chị luôn giữ được sự mạnh mẽ, vui tươi và được bao bọc bởi yêu thương mỗi ngày. Chúc chị một ngày 8/3 thật trọn vẹn! 🌷💖" onclick="openEnvelope(this)">
+                <div class="card-img"><img src="image/member/ThuHue.jpg" alt="Thu Huế"></div>
+                <div class="card-body">
+                    <h3 class="card-name">Đỗ Thị Thu Huế</h3>
+                    <p class="card-tagline">8/3 Vui vẻ nhé !</p>
+                    <span class="card-btn">✉️ Đọc lời chúc</span>
+                </div>
+            </article>
+
+            <article class="card" data-name="Đỗ Thị Diệu Linh" data-message="Diệu Linh ơi, ngày 8/3 này A* Squad muốn nói với chị rằng: sự năng động và nhiệt huyết của chị luôn là nguồn cảm hứng cho cả team. Chúc chị mãi giữ được ngọn lửa ấy, luôn yêu đời và tỏa sáng rực rỡ theo cách riêng của mình nhé! 🌹🎀" onclick="openEnvelope(this)">
+                <div class="card-img"><img src="image/member/DieuLinh.jpg" alt="Diệu Linh"></div>
+                <div class="card-body">
+                    <h3 class="card-name">Đỗ Thị Diệu Linh</h3>
+                    <p class="card-tagline">8/3 Sôi động nhé !</p>
+                    <span class="card-btn">✉️ Đọc lời chúc</span>
+                </div>
+            </article>
+
+            <article class="card" data-name="Vũ Thùy Dung" data-message="Thùy Dung ơi, ngày 8/3 không đủ để nói hết lời biết ơn dành cho chị. Cảm ơn chị đã luôn dịu dàng, chu đáo và mang đến sự ấm áp cho mọi người. Chúc chị luôn bình an, trọn vẹn yêu thương và hạnh phúc mỗi ngày! 💐🌿" onclick="openEnvelope(this)">
+                <div class="card-img"><img src="image/member/ThuyDung.jpg" alt="Thùy Dung"></div>
+                <div class="card-body">
+                    <h3 class="card-name">Vũ Thùy Dung</h3>
+                    <p class="card-tagline">8/3 Trọn vẹn nhé !</p>
+                    <span class="card-btn">✉️ Đọc lời chúc</span>
+                </div>
+            </article>
+
+            <article class="card" data-name="Vũ Thùy Dung" data-message="Một lần nữa, A* Squad muốn chúc chị Thùy Dung mãi mãi tỏa sáng và tự tin! Chị là minh chứng cho sức mạnh và vẻ đẹp của người phụ nữ hiện đại. Mong cuộc sống của chị luôn ngập tràn niềm vui, hoa và những điều kỳ diệu! 🌺🦋" onclick="openEnvelope(this)">
+                <div class="card-img"><img src="image/member/ThuyDung.jpg" alt="Thùy Dung"></div>
+                <div class="card-body">
+                    <h3 class="card-name">Vũ Thùy Dung</h3>
+                    <p class="card-tagline">8/3 Tỏa sáng nhé !</p>
+                    <span class="card-btn">✉️ Đọc lời chúc</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- MESSAGE & POEM SECTION -->
+    <section class="section-message" id="message">
+        <div class="message-container">
+            <div class="message-left">
+                <div class="msg-icon">🌸</div>
+                <h2>Nhân dịp<br>8 / 3</h2>
+                <p>Lời chúc từ tất cả anh em<br>A* Squad</p>
+            </div>
+            <div class="message-right">
+                <p class="msg-greeting">
+                    A<sup>*</sup> Squad chúc các bóng hồng của chúng ta ngày càng xinh đẹp, hạnh phúc và tự tin hơn!
+                    Chúc chị em đạt được những mục tiêu mà bản thân đã đề ra trong hiện tại và cả tương lai !!!
+                </p>
+                <div class="msg-divider"></div>
+                <p class="poem-title">🌸 Thơ tặng chị em</p>
+                <p class="poem-line">A Sao phát hiện tám tháng ba</p>
+                <p class="poem-line">Chị em phụ nữ, ra nhận quà,</p>
+                <p class="poem-line">Thơm ngon vào bụng, hoa vài đóa,</p>
+                <p class="poem-line">Vui mừng trọn vẹn, tám tháng ba.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM MARQUEE -->
+    <div class="marquee-banner marquee-bottom">
+        <div class="marquee-track">
+            <span class="marquee-text">🌸 Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc <span class="marquee-dot"></span> Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc <span class="marquee-dot"></span> Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc 🌸</span>
+            <span class="marquee-text">🌸 Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc <span class="marquee-dot"></span> Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc <span class="marquee-dot"></span> Vui vẻ <span class="marquee-dot"></span> Hạnh phúc <span class="marquee-dot"></span> Trọn vẹn từng khoảnh khắc 🌸</span>
+        </div>
     </div>
-    <div class="section-2">
-        <div class="card">
-            <p class="happy">8/3 Nhiều quà nhé !</p>
-            <img src="image/member/YenVy.jpg" alt="YenVy">
-            <h3 class="name">Nguyễn Thị Yến Vy</h3>
-        </div>
-        <div class="card">
-            <p class="happy">8/3 Vui vẻ nhé !</p>
-            <img src="image/member/ThuHue.jpg" alt="ThuHue">
-            <h3 class="name">Đỗ Thị Thu Huế</h3>
-        </div>
-        <div class="card">
-            <p class="happy">8/3 sôi động nhé !</p>
-            <img src="image/member/DieuLinh.jpg" alt="DieuLinh">
-            <h3 class="name">Đỗ Thị Diệu Linh</h3>
-        </div>
-        <div class="card">
-            <p class="happy">8/3 trọn vẹn nhé !</p>
-            <img src="image/member/ThuyDung.jpg" alt="ThuyDung">
-            <h3 class="name">Vũ Thùy Dung</h3>
-        </div>
-        <div class="card">
-            <p class="happy">8/3 trọn vẹn nhé !</p>
-            <img src="image/member/ThuyDung.jpg" alt="ThuyDung">
-            <h3 class="name">Vũ Thùy Dung</h3>
+
+    <footer class="footer">
+        <div class="footer-accent"></div>
+        <p class="footer-brand">A* Squad</p>
+        <p class="footer-text">Chúc mừng ngày Quốc tế Phụ nữ 8/3 🌸</p>
+        <p class="footer-copy">© 2026 A* Squad — Made with 💗</p>
+    </footer>
+
+    <!-- ENVELOPE MODAL -->
+    <div class="envelope-overlay" id="envelopeOverlay" onclick="closeEnvelopeOutside(event)">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <button class="envelope-close" onclick="closeEnvelope()" aria-label="Đóng">✕</button>
+            <!-- Letter sits ON TOP — z-index 6 -->
+            <div class="letter" id="letter">
+                <p class="letter-label">Lời chúc dành riêng cho</p>
+                <h2 class="letter-name" id="letterName">—</h2>
+                <div class="letter-line"></div>
+                <p class="letter-message" id="letterMessage"></p>
+                <p class="letter-flowers">🌸 🌷 🌹 🌺 💐</p>
+                <p class="letter-sign">— Với yêu thương từ A* Squad —</p>
+            </div>
+            <!-- Flap — z-index 3, opens upward -->
+            <div class="envelope-flap" id="envelopeFlap"></div>
+            <!-- Body — z-index 4, covers letter bottom -->
+            <div class="envelope-body"><span class="heart-seal">💗</span></div>
         </div>
     </div>
-    <div class="section-3">
-        <p>Nhân dịp 8/3 !</p>
-        <p>A<sup>*</sup> SQUAD <span>chúc các bóng hồng của chúng ta ngày càng xinh đẹp, hạnh phúc và tự tin hơn</span></p>
-        <p><span>Chúc chị em đạt được những mục tiêu mà bản thân đã đề ra trong hiện tại và cả tương lai !!!</span></p>
-        <span class="poem">Kết:
-            <p class="line">A Sao phát hiện tám tháng ba</p>
-            <p class="line">Chị em phụ nữ, ra nhận quà,</p>
-            <p class="line">Thơm ngon vào bụng, hoa vài đóa,</p>
-            <p class="line">Vui mừng trọn vẹn, tám tháng ba.</p>
-        </span>
-    </div>
+
+    <script>
+        // Envelope
+        function openEnvelope(card) {
+            document.getElementById('letterName').textContent = card.dataset.name;
+            document.getElementById('letterMessage').textContent = card.dataset.message;
+            const overlay = document.getElementById('envelopeOverlay');
+            const wrapper = document.getElementById('envelopeWrapper');
+            wrapper.classList.remove('opened');
+            overlay.classList.add('active');
+            setTimeout(() => { wrapper.classList.add('opened'); addSparkles(wrapper); }, 350);
+        }
+        function closeEnvelope() {
+            const overlay = document.getElementById('envelopeOverlay');
+            const wrapper = document.getElementById('envelopeWrapper');
+            wrapper.classList.remove('opened');
+            setTimeout(() => { overlay.classList.remove('active'); clearSparkles(wrapper); }, 500);
+        }
+        function closeEnvelopeOutside(e) { if (e.target === e.currentTarget) closeEnvelope(); }
+        function addSparkles(el) {
+            const em = ['✨','⭐','💫','🌟','💖'];
+            for (let i = 0; i < 6; i++) {
+                const s = document.createElement('span');
+                s.className = 'sparkle';
+                s.textContent = em[Math.floor(Math.random() * em.length)];
+                s.style.top = Math.random()*100+'%';
+                s.style.left = Math.random()*100+'%';
+                s.style.animationDelay = Math.random()+'s';
+                el.appendChild(s);
+            }
+        }
+        function clearSparkles(el) { el.querySelectorAll('.sparkle').forEach(s => s.remove()); }
+        document.addEventListener('keydown', e => { if (e.key==='Escape') closeEnvelope(); });
+
+        // Scroll observer
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        const msg = document.getElementById('message');
+        if (msg) obs.observe(msg);
+
+        // Petals
+        (function(){
+            const c = document.getElementById('petals-canvas');
+            if (!c) return;
+            const ctx = c.getContext('2d');
+            const resize = () => { c.width = innerWidth; c.height = innerHeight; };
+            resize(); addEventListener('resize', resize);
+            const cols = ['rgba(209,71,122,0.12)','rgba(232,160,181,0.18)','rgba(248,228,236,0.25)','rgba(240,208,216,0.15)'];
+            class P {
+                constructor(init) { this.reset(); if (init) this.y = Math.random()*c.height; }
+                reset() {
+                    this.x = Math.random()*c.width; this.y = -15;
+                    this.s = 4+Math.random()*7; this.vy = 0.3+Math.random()*0.8;
+                    this.vx = (Math.random()-0.5)*0.5;
+                    this.r = Math.random()*Math.PI*2; this.rv = (Math.random()-0.5)*0.015;
+                    this.col = cols[Math.floor(Math.random()*cols.length)];
+                    this.ph = Math.random()*Math.PI*2; this.freq = 0.006+Math.random()*0.012;
+                }
+                update() { this.y+=this.vy; this.x+=Math.sin(this.ph)*this.vx; this.ph+=this.freq; this.r+=this.rv; if(this.y>c.height+15) this.reset(); }
+                draw() {
+                    ctx.save(); ctx.translate(this.x,this.y); ctx.rotate(this.r); ctx.fillStyle=this.col;
+                    ctx.beginPath(); ctx.moveTo(0,0);
+                    ctx.bezierCurveTo(this.s/2,-this.s,this.s,-this.s/2,0,this.s);
+                    ctx.bezierCurveTo(-this.s,-this.s/2,-this.s/2,-this.s,0,0);
+                    ctx.fill(); ctx.restore();
+                }
+            }
+            const n = Math.min(25, Math.floor(innerWidth/50));
+            const ps = Array.from({length:n}, ()=>new P(true));
+            (function loop(){ ctx.clearRect(0,0,c.width,c.height); ps.forEach(p=>{p.update();p.draw();}); requestAnimationFrame(loop); })();
+        })();
+    </script>
 </body>
 </html>
