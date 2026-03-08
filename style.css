@@ -216,6 +216,11 @@ body {
     backface-visibility: hidden;
 }
 
+img[alt="Thùy Dung"] {
+    object-fit: cover;
+    object-position: center 30%; /* Số % càng nhỏ thì ảnh càng được kéo xuống để lộ phần trên */
+}
+
 .card:hover .card-img img {
     transform: scale3d(1.08, 1.08, 1);
 }
